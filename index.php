@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,6 +16,7 @@
   <!-- CSS -->
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
   <!-- Animated Background -->
@@ -36,30 +38,39 @@
   </header>
 
   <!-- Hero -->
+  <!-- Hero -->
   <section class="hero">
     <div class="container hero-content">
-      <div class="hero-badge reveal">
-        <span class="dot"></span> Available for Remote Work
+      <div class="hero-text">
+        <div class="hero-badge reveal">
+          <span class="dot"></span> Available for Remote Work
+        </div>
+        <p class="hero-tag reveal">Full-Stack & Mobile Developer</p>
+        <h1 class="reveal">Hi, I'm <span>Qussai Al-Saffoury</span></h1>
+        <p class="hero-desc reveal">
+          I build production web and mobile applications that solve real business problems.
+          <span class="typewriter" id="typewriter"></span>
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-briefcase"></i> View Projects
+          </a>
+          <a href="cv.php" class="btn btn-outline">
+            <i class="fa-solid fa-file-lines"></i> View CV
+          </a>
+        </div>
+        <div class="hero-socials reveal">
+          <a href="https://github.com/kitronic" target="_blank"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/qussai-al-saffoury-01064b23a/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:info@kitronic.tech"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://wa.me/963933326882" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
       </div>
-      <p class="hero-tag reveal">Full-Stack & Mobile Developer</p>
-      <h1 class="reveal">Hi, I'm <span>Qussai Al-Saffoury</span></h1>
-      <p class="hero-desc reveal">
-        I build production web and mobile applications that solve real business problems.
-        <span class="typewriter" id="typewriter"></span>
-      </p>
-      <div class="hero-buttons reveal">
-        <a href="#projects" class="btn btn-primary">
-          <i class="fa-solid fa-briefcase"></i> View Projects
-        </a>
-        <a href="cv.php" class="btn btn-outline">
-          <i class="fa-solid fa-file-lines"></i> View CV
-        </a>
-      </div>
-      <div class="hero-socials reveal">
-        <a href="https://github.com/kitronic" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/qussai-al-saffoury-01064b23a/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="mailto:info@kitronic.tech" title="Email"><i class="fa-solid fa-envelope"></i></a>
-        <a href="https://wa.me/963933326882" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+      <!-- الصورة الشخصية -->
+      <div class="hero-photo reveal">
+        <div class="photo-ring"></div>
+        <img src="assets/profile.jpg" alt="Qussai Al-Saffoury" />
       </div>
     </div>
   </section>
@@ -253,4 +264,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>
