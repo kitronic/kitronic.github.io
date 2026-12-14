@@ -1,4 +1,11 @@
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/falcfpbx/public_html/
-    - /bin/cp -R * $DEPLOYPATH
+    - export DEPLOYPATH=/home/falcfpbx/kitronic.tech/
+    - /bin/cp index.php $DEPLOYPATH
+    - /bin/cp cv.php $DEPLOYPATH
+    - /bin/cp download-cv.php $DEPLOYPATH
+    - /bin/cp data.php $DEPLOYPATH
+    - /bin/cp style.css $DEPLOYPATH
+    - /bin/cp script.js $DEPLOYPATH
+    - /bin/cp -R assets $DEPLOYPATH
+    - /bin/cp -R vendor $DEPLOYPATH
