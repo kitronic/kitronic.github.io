@@ -4,6 +4,8 @@
     { "src": "*.php", "use": "vercel-php@0.7.2" }
   ],
   "routes": [
+    { "src": "/cv.php", "dest": "/cv.php" },
+    { "src": "/download-cv.php", "dest": "/download-cv.php" },
     { "src": "/(.*)", "dest": "/index.php" }
   ]
 }
