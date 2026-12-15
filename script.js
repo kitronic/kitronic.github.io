@@ -1,30 +1,30 @@
-// Mobile menu toggle
 const menuToggle = document.getElementById('menuToggle');
 const nav = document.getElementById('nav');
 
-menuToggle.addEventListener('click', () => {
-  nav.classList.toggle('open');
-});
+if (menuToggle) {
+  menuToggle.addEventListener('click', () => nav.classList.toggle('open'));
+}
 
 document.querySelectorAll('.nav a').forEach(link => {
   link.addEventListener('click', () => nav.classList.remove('open'));
 });
 
-// Current year
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-// Smooth scroll
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function (e) {
-    e.preventDefault();
-    const target = document.querySelector(this.getAttribute('href'));
-    if (target) target.scrollIntoView({ behavior: 'smooth' });
+    const href = this.getAttribute('href');
+    if (href.length > 1) {
+      e.preventDefault();
+      const target = document.querySelector(href);
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    }
   });
 });
 
-// Scroll Reveal
+// Scroll reveal
 const revealElements = document.querySelectorAll('.reveal');
-
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -33,24 +33,20 @@ const revealObserver = new IntersectionObserver((entries) => {
     }
   });
 }, { threshold: 0.15 });
-
 revealElements.forEach(el => revealObserver.observe(el));
 
-// Typewriter effect
-const words = ['Java · C# · PHP', 'Flutter · Dart', 'SQL · REST API'];
+// Typewriter
+const words = window.TYPEWRITER_WORDS || ['Java · C# · PHP'];
 const typewriter = document.getElementById('typewriter');
 let wordIndex = 0, charIndex = 0, isDeleting = false;
 
 function typeLoop() {
   if (!typewriter) return;
   const current = words[wordIndex];
-  if (isDeleting) {
-    charIndex--;
-  } else {
-    charIndex++;
-  }
-  typewriter.textContent = current.substring(0, charIndex);
+  if (isDeleting) charIndex--;
+  else charIndex++;
 
+  typewriter.textContent = current.substring(0, charIndex);
   let speed = isDeleting ? 40 : 80;
 
   if (!isDeleting && charIndex === current.length) {
@@ -61,8 +57,6 @@ function typeLoop() {
     wordIndex = (wordIndex + 1) % words.length;
     speed = 300;
   }
-
   setTimeout(typeLoop, speed);
 }
-
 typeLoop();
