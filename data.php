@@ -103,7 +103,6 @@ I designed the entire website (frontend + RTL Arabic UI) and built the plugin fr
             ],
             'cover' => 'assets/projects/saffoury-paper-cover.jpg',
             'gallery' => [
-                'assets/projects/saffoury-paper-main.jpg',
                 'assets/projects/saffoury-paper-1.jpg',
                 'assets/projects/saffoury-paper-2.jpg',
                 'assets/projects/saffoury-paper-3.jpg',
