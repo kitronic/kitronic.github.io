@@ -101,7 +101,7 @@ I designed the entire website (frontend + RTL Arabic UI) and built the plugin fr
                 ['name' => 'Firebase', 'icon' => 'fa-solid fa-fire'],
                 ['name' => 'QR Code', 'icon' => 'fa-solid fa-qrcode'],
             ],
-            'cover' => 'assets/projects/saffoury-paper-cover.png',
+            'cover' => 'assets/projects/saffoury-paper-cover.jpg',
             'gallery' => [
                 'assets/projects/saffoury-paper-main.jpg',
                 'assets/projects/saffoury-paper-1.jpg',
@@ -170,7 +170,7 @@ I am currently migrating the entire system to Flutter — replacing both the And
                 'New Flutter version replaces both old Android and Windows apps',
             ],
             'links' => [
-                ['label' => 'GitHub', 'url' => 'https://github.com/kitronic', 'icon' => 'fa-brands fa-github'],
+                // ['label' => 'GitHub', 'url' => 'https://github.com/kitronic', 'icon' => 'fa-brands fa-github'],
             ],
         ],
 
