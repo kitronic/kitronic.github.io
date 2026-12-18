@@ -300,7 +300,7 @@ I am currently migrating the entire system to Flutter — replacing both the And
             'degree' => 'B.Sc. Software Engineering',
             'school' => 'Arab International University (AIU)',
             'location' => 'Damascus, Syria',
-            'start' => '2014',
+            'start' => '2010',
             'end' => '2018',
         ],
     ],
