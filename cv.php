@@ -1,5 +1,11 @@
 <?php
 $d = require __DIR__ . '/data.php';
+
+$phoneHref = 'tel:' . preg_replace('/[^\d+]/', '', $d['phone'] ?? '');
+$emailHref = 'mailto:' . ($d['email'] ?? '');
+$website = $d['website'] ?? '';
+$linkedin = $d['linkedin'] ?? '';
+$github = $d['github'] ?? '';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -94,10 +100,19 @@ $d = require __DIR__ . '/data.php';
       color: #cbd5e1;
     }
 
-    .cv-contact span {
+    .cv-contact a {
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      color: #cbd5e1;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .cv-contact a:hover {
+      color: #fff;
+      border-bottom-color: #7dd3fc;
     }
 
     .cv-contact i {
@@ -386,6 +401,27 @@ $d = require __DIR__ . '/data.php';
         flex-direction: column;
       }
     }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+
+      .sheet {
+        box-shadow: none;
+        border-radius: 0;
+      }
+
+      .cv-actions {
+        display: none;
+      }
+
+      .cv-contact a {
+        color: #fff;
+        border-bottom: none;
+      }
+    }
   </style>
 </head>
 
@@ -399,11 +435,35 @@ $d = require __DIR__ . '/data.php';
         <h1><?= htmlspecialchars($d['name']) ?></h1>
         <div class="role"><?= htmlspecialchars($d['title']) ?></div>
         <div class="cv-contact">
-          <span><i class="fa-solid fa-envelope"></i> <?= htmlspecialchars($d['email']) ?></span>
-          <span><i class="fa-solid fa-phone"></i> <?= htmlspecialchars($d['phone']) ?></span>
-          <span><i class="fa-solid fa-globe"></i> <?= htmlspecialchars($d['website']) ?></span>
-          <span><i class="fa-brands fa-linkedin"></i> LinkedIn</span>
-          <span><i class="fa-brands fa-github"></i> GitHub</span>
+          <?php if (!empty($d['email'])): ?>
+            <a href="<?= htmlspecialchars($emailHref) ?>">
+              <i class="fa-solid fa-envelope"></i> <?= htmlspecialchars($d['email']) ?>
+            </a>
+          <?php endif; ?>
+
+          <?php if (!empty($d['phone'])): ?>
+            <a href="<?= htmlspecialchars($phoneHref) ?>">
+              <i class="fa-solid fa-phone"></i> <?= htmlspecialchars($d['phone']) ?>
+            </a>
+          <?php endif; ?>
+
+          <?php if (!empty($website)): ?>
+            <a href="<?= htmlspecialchars($website) ?>" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-globe"></i> <?= htmlspecialchars(preg_replace('#^https?://#', '', $website)) ?>
+            </a>
+          <?php endif; ?>
+
+          <?php if (!empty($linkedin)): ?>
+            <a href="<?= htmlspecialchars($linkedin) ?>" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+          <?php endif; ?>
+
+          <?php if (!empty($github)): ?>
+            <a href="<?= htmlspecialchars($github) ?>" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          <?php endif; ?>
         </div>
       </div>
     </div>
@@ -440,7 +500,15 @@ $d = require __DIR__ . '/data.php';
         <h2><i class="fa-solid fa-code"></i> Key Projects</h2>
         <?php foreach ($d['projects'] as $p): ?>
           <div class="proj">
-            <h3><?= htmlspecialchars($p['title']) ?></h3>
+            <h3>
+              <?php if (!empty($p['slug'])): ?>
+                <a href="project.php?slug=<?= urlencode($p['slug']) ?>" style="color: inherit; text-decoration: none;">
+                  <?= htmlspecialchars($p['title']) ?>
+                </a>
+              <?php else: ?>
+                <?= htmlspecialchars($p['title']) ?>
+              <?php endif; ?>
+            </h3>
             <p><?= htmlspecialchars($p['short']) ?></p>
             <div class="tags">
               <?php foreach ($p['tags'] as $t): ?>
@@ -471,7 +539,7 @@ $d = require __DIR__ . '/data.php';
             <div class="meta">
               <i class="fa-solid fa-location-dot"></i>
               <?= htmlspecialchars($e['school']) ?> — <?= htmlspecialchars($e['location']) ?>
-              &nbsp;|&nbsp;
+               | 
               <?= htmlspecialchars($e['start']) ?> – <?= htmlspecialchars($e['end']) ?>
             </div>
           </div>

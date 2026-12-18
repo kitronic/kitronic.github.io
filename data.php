@@ -2,10 +2,10 @@
 return [
     // ===== المعلومات الشخصية =====
     'name' => 'Qussai Al-Saffoury',
-    'title' => 'Full-Stack & Mobile Developer',
-    'tagline' => 'Full-Stack & Mobile Developer',
-    'hero_badge' => 'Available for Remote Work',
-    'hero_desc' => 'I build production web, mobile, and enterprise applications that solve real business problems.',
+    'title' => 'Self-Taught Full-Stack & Mobile Developer',
+    'tagline' => 'Independent Systems Builder · Full-Stack & Mobile Developer',
+    'hero_badge' => 'Open to Remote Roles & Collaboration',
+    'hero_desc' => 'Self-taught engineer building production web, mobile, and business systems end-to-end.',
     'typewriter' => ['Java · C# · PHP', 'Flutter · Dart', 'SQL · REST API', 'WordPress · WooCommerce'],
 
     // ===== الصورة الشخصية =====
@@ -20,23 +20,23 @@ return [
     'linkedin' => 'https://www.linkedin.com/in/qussai-al-saffoury-01064b23a/',
 
     // ===== نبذة =====
-    'summary' => 'Software Engineer with 6+ years of hands-on experience building production web, mobile, and enterprise applications, combined with 10+ years managing business operations as Founder & General Manager of a paper and cardboard trading company. Designed and developed complete systems from scratch: a full enterprise inventory & accounting system (Java, C#, PHP, SQL, REST API, QR-driven, cutting optimization, multi-currency, Firebase); a custom WordPress e-commerce plugin (Kitronic) powering an Arabic children\'s fashion store with AI chatbot, Telegram Admin Bot, AI image analysis, multi-channel notifications, analytics, and 15+ modules; and an Android remote PC control app (graduation project, AIU 2017). Currently migrating the entire enterprise system to Flutter for cross-platform Android + Windows with modern responsive UI and direct WiFi printing. Combines deep business understanding with full-stack technical execution to deliver scalable, practical software.',
+    'summary' => 'Self-taught Software Engineer who built and shipped production applications independently out of hands-on practice, alongside managing operations at Saffoury Paper & Cardboard Trading since 2018 (no prior corporate team employment; adaptable to team workflows). Designed and built complete systems from scratch: SaffouryPaper (Java Android, C# Windows, PHP REST API, SQL, encrypted QR workflows, cutting optimization, multi-currency, Firebase, dynamic UI via Reflection); kitronic-tools, a custom WordPress/WooCommerce plugin (15+ modules, extensible class-based frontend/settings/notifications/AI skills, HTTP prompt-based chatbot, Telegram Admin Bot, external AI image-analysis API integration); and Smart Remote (graduation project, AIU 2017). Currently migrating SaffouryPaper to Flutter for Android + Windows with direct WiFi printing.',
+
     // ===== المشاريع =====
     'projects' => [
 
         // ===== Project 1: Tasneem Dreams =====
-        // ===== Project 1: Tasneem Dreams =====
         [
             'slug' => 'tasneem-dreams-wordpress-plugin',
-            'title' => 'Tasneem Dreams — WordPress E-Commerce Suite (Kitronic Plugin)',
-            'short' => 'Full custom WordPress e-commerce platform with AI chatbot, Telegram Admin Bot, AI image analysis, notifications, analytics, and 15+ integrated modules.',
-            'description' => 'Designed and developed a complete WordPress e-commerce solution for Tasneem Dreams (children\'s fashion store). Built a custom plugin with AI-powered features, Telegram Admin Bot, multi-channel notifications, analytics dashboard, and more — including the full website design and frontend.',
+            'title' => 'Tasneem Dreams — WordPress E-Commerce Suite (kitronic-tools)',
+            'short' => 'Full custom WordPress e-commerce platform with AI chatbot, Telegram Admin Bot, AI image analysis API integration, notifications, analytics, and 15+ integrated modules.',
+            'description' => 'Designed and developed a complete WordPress e-commerce solution for Tasneem Dreams (children\'s fashion store). Built a custom plugin with external AI API integrations, Telegram Admin Bot, multi-channel notifications, analytics dashboard, and more — including the full website design and frontend.',
             'tags' => [
                 ['name' => 'WordPress', 'icon' => 'fa-brands fa-wordpress'],
                 ['name' => 'PHP', 'icon' => 'fa-brands fa-php'],
                 ['name' => 'JavaScript', 'icon' => 'fa-brands fa-js'],
                 ['name' => 'WooCommerce', 'icon' => 'fa-solid fa-cart-shopping'],
-                ['name' => 'AI', 'icon' => 'fa-solid fa-robot'],
+                ['name' => 'AI API Integration', 'icon' => 'fa-solid fa-robot'],
                 ['name' => 'Telegram API', 'icon' => 'fa-brands fa-telegram'],
                 ['name' => 'REST API', 'icon' => ''],
             ],
@@ -49,19 +49,20 @@ return [
                 'assets/projects/tasneem-5.png',
             ],
             'video' => '',
-            'story' => 'Tasneem Dreams is a children\'s fashion e-commerce store. The challenge was to build a complete, modern Arabic e-commerce experience with enterprise-level features: AI-powered product recommendations, multi-channel notifications, and a full admin dashboard.
+            'story' => 'Tasneem Dreams is a children\'s fashion e-commerce store. The challenge was to build a complete, modern Arabic e-commerce experience with enterprise-level features: AI-powered product workflows, multi-channel notifications, and a full admin dashboard.
 
-The core of the system is a custom WordPress plugin I developed called "Kitronic-WordPress-Tools", which adds a full e-commerce toolkit — AI chatbot (Dreamy) that customers can talk to in Arabic for product search and support, a Telegram Admin Bot that lets the admin add/edit products and send images that AI analyzes to auto-generate product titles, descriptions, and attributes, plus multi-channel notifications (Telegram/WhatsApp/Email/SMS), analytics widgets, loyalty points, referral system, abandoned cart recovery, bundles, campaigns, reservations, supplier management, shipping routes, invoice generation, and PWA support.
+The core of the system is a custom WordPress plugin I developed called "kitronic-tools", which adds a full e-commerce toolkit — AI chatbot (Dreamy) built with structured prompts sent over HTTP endpoints for product search and support, a Telegram Admin Bot that lets the admin add/edit products and send images routed to external AI APIs for analysis to auto-generate product titles, descriptions, and attributes, plus multi-channel notifications (Telegram/WhatsApp/Email/SMS), analytics widgets, loyalty points, referral system, abandoned cart recovery, bundles, campaigns, reservations, supplier management, shipping routes, invoice generation, and PWA support.
 
-I designed the entire website (frontend + RTL Arabic UI) and built the plugin from scratch — making it possible to run the whole store from Telegram with AI assistance.',
+The plugin uses an extensible class-driven architecture where frontend rendering, settings dashboard tabs, communication channels, notifications, and AI skills are dynamic — adding a new class plugs capabilities in with minimal boilerplate. I designed the entire website (frontend + RTL Arabic UI) and built the plugin from scratch — making it possible to run the whole store from Telegram with AI API assistance.',
             'features' => [
                 'Full WordPress website design (RTL Arabic)',
-                'Custom WordPress plugin (Kitronic-WordPress-Tools) — 15+ integrated modules',
-                'AI chatbot "Dreamy" for product search and customer support (customers can chat in Arabic)',
-                'AI-powered product image analysis (upload image → auto-generate product info)',
-                'AI product image → auto-create product title, description & attributes',
+                'Custom WordPress plugin (kitronic-tools) — 15+ integrated modules',
+                'Extensible class-based architecture: dynamic frontend, admin settings dashboard, communication channels, notifications, and AI skills',
+                'AI chatbot "Dreamy" for product search and customer support (prompt orchestration over HTTP URL endpoints in Arabic)',
+                'External AI API integration for product image analysis (upload image → auto-generate product info)',
+                'AI image analysis workflow → auto-create product title, description & attributes',
                 'Telegram Admin Bot: admin can chat with a bot to add/edit products remotely',
-                'Admin sends a product image on Telegram → AI analyzes it and auto-creates a WooCommerce product',
+                'Admin sends a product image on Telegram → sent to AI API for analysis and auto-creates a WooCommerce product',
                 'Full product creation from Telegram without logging into WordPress',
                 'Real-time Telegram notifications to admin (new orders, low stock, etc.)',
                 'Multi-channel notifications: Telegram, WhatsApp, Email, SMS',
@@ -84,7 +85,6 @@ I designed the entire website (frontend + RTL Arabic UI) and built the plugin fr
             ],
         ],
 
-        // ===== Project 2: Inventory & Accounting =====
         // ===== Project 2: SaffouryPaper Inventory & Accounting System =====
         [
             'slug' => 'saffoury-paper-inventory-accounting',
@@ -113,12 +113,11 @@ I designed the entire website (frontend + RTL Arabic UI) and built the plugin fr
                 'assets/projects/saffoury-paper-as.png',
                 'assets/projects/saffoury-paper-inv.png',
                 'assets/projects/saffoury-paper-label.png',
-
             ],
             'video' => '',
-            'story' => 'SaffouryPaper is a complete business management system built from scratch for Al-Safouri Paper & Cardboard Trading. It replaced manual paper-based operations with a fully digitized workflow — from inventory and accounting to QR-coded actions, cutting optimization, and real-time notifications.
+            'story' => 'SaffouryPaper is a complete business management system built from scratch for Saffoury Paper & Cardboard Trading. It replaced manual paper-based operations with a fully digitized workflow — from inventory and accounting to QR-coded actions, cutting optimization, and real-time notifications.
 
-The system runs across three layers: an Android app (Java) used daily by sales reps and warehouse staff, a C# Windows application for desktop operations (invoice printing, QR HID scanner support, reports), and a PHP REST API + SQL database on cPanel that serves as the centralized backend. The API is fully dynamic — it detects available tables and builds requests accordingly.
+The system runs across three layers: an Android app (Java) used daily by sales reps and warehouse staff, a C# Windows application for desktop operations (invoice printing, QR HID scanner support, reports), and a PHP REST API + SQL database on cPanel that serves as the centralized backend. The API is fully dynamic — it detects available tables and builds requests accordingly. Mirroring that dynamic REST design, UI classes and screens are generated dynamically using Reflection to reduce repetitive boilerplate as schemas evolve.
 
 Every entity (product, invoice, payment, cutting order, etc.) has a unique QR code containing encrypted JSON. Scanning it from either the Android app or the C# Windows app immediately opens the correct action screen (edit, cancel, add product to invoice, etc.).
 
@@ -130,6 +129,7 @@ I am currently migrating the entire system to Flutter — replacing both the And
                 'Android app (Java) used daily by staff — inventory, invoices, accounts, cutting, reports',
                 'C# Windows app for desktop — invoice printing, QR HID scanner, reports',
                 'PHP REST API on cPanel — fully dynamic (auto-detects tables and builds requests)',
+                'Dynamic UI class/screen generation using Reflection (matching the dynamic REST API approach)',
                 'SQL database designed from scratch — full schema',
 
                 // QR system
@@ -168,9 +168,7 @@ I am currently migrating the entire system to Flutter — replacing both the And
                 'Custom invoice design (fully customizable per user preference)',
                 'New Flutter version replaces both old Android and Windows apps',
             ],
-            'links' => [
-                // ['label' => 'GitHub', 'url' => 'https://github.com/kitronic', 'icon' => 'fa-brands fa-github'],
-            ],
+            'links' => [],
         ],
 
         // ===== Project 3: Smart Remote =====
@@ -248,12 +246,12 @@ I am currently migrating the entire system to Flutter — replacing both the And
         [
             'title' => 'AI & Integrations',
             'icon' => 'fa-solid fa-robot',
-            'items' => 'AI Chatbots, AI Image Analysis, Telegram Bot API, WhatsApp API, Firebase, REST Integrations',
+            'items' => 'AI API Integration, Prompt Orchestration, Telegram Bot API, WhatsApp API, Firebase, REST Integrations',
         ],
         [
             'title' => 'Business & Operations',
             'icon' => 'fa-solid fa-chart-line',
-            'items' => 'Inventory Management, Accounting Logic, Cutting Optimization, Multi-Currency, Role-Based Permissions, Analytics',
+            'items' => 'Inventory Management, Accounting Logic, Cutting Optimization, Multi-Currency, RBAC, Analytics',
         ],
         [
             'title' => 'Tools',
@@ -262,34 +260,31 @@ I am currently migrating the entire system to Flutter — replacing both the And
         ],
     ],
 
-    // ===== الخبرات =====
+    // ===== الخبرات (تُعرض في CV — مسار مستقل/عصامي) =====
     'experience' => [
         [
-            'role' => 'Founder, General Manager & Full-Stack Developer',
-            'company' => 'Al-Safouri Paper & Cardboard Trading',
+            'role' => 'Independent Systems Builder & Operations Manager (Solo)',
+            'company' => 'Saffoury Paper & Cardboard Trading',
             'location' => 'Syria',
-            'start' => '2014',
+            'start' => '2018',
             'end' => 'Present',
             'bullets' => [
-                'Founded and managed daily business operations (sales, accounting, inventory, administration) for 10+ years.',
-                'Independently designed and developed a complete enterprise management system (SaffouryPaper) used daily by staff — covering inventory, accounting, invoicing, QR-driven actions, cutting optimization, multi-currency, role-based permissions, and Firebase notifications.',
-                'Built the system across 3 layers: Android app (Java), C# Windows app, PHP REST API + SQL database.',
-                'Designed and implemented cutting optimization algorithm (configurable 1–10 cm range) with intelligent roll suggestion and parent-child (roll → carton bale) tracking.',
-                'Developed a fully dynamic REST API that auto-detects available tables and builds requests accordingly.',
-                'Currently migrating the entire system to Flutter for Android + Windows — modern responsive UI, direct WiFi printing, custom invoice design.',
+                'Self-taught solo execution: managed daily operations (sales, accounting, inventory, administration) while independently building software out of personal interest and real business needs.',
+                'Designed and built SaffouryPaper from scratch (Java Android, C# Windows, PHP REST API, SQL) — inventory, accounting, invoicing, encrypted QR actions, cutting optimization, multi-currency, RBAC, and Firebase notifications.',
+                'Built a dynamic REST API (auto-detecting tables) paired with Reflection-based dynamic UI class/screen generation.',
+                'Implemented cutting optimization (1–10 cm configurable range) with roll-to-bale tracking; migrating clients to Flutter for Android + Windows with direct WiFi printing.',
             ],
         ],
         [
-            'role' => 'Full-Stack Developer & WordPress Plugin Developer',
-            'company' => 'Tasneem Dreams (Freelance)',
+            'role' => 'Independent WordPress & Plugin Builder (Self-Directed)',
+            'company' => 'Tasneem Dreams',
             'location' => 'Remote',
-            'start' => '2024',
+            'start' => '2026',
             'end' => 'Present',
             'bullets' => [
-                'Designed and developed the complete website for Tasneem Dreams — an Arabic children\'s fashion e-commerce store (WordPress + WooCommerce, RTL design).',
-                'Built a custom WordPress plugin called "Kitronic" (15+ integrated modules) — AI chatbot "Dreamy", Telegram Admin Bot, AI image analysis, multi-channel notifications (Telegram/WhatsApp/Email/SMS), analytics dashboard, loyalty points, referral system, abandoned cart recovery, bundles, campaigns, reservations, supplier management, shipping routes, invoices, PWA support, multi-currency.',
-                'Implemented Telegram Admin Bot allowing the admin to add/edit products and send product images that AI analyzes to auto-generate product titles, descriptions, and attributes.',
-                'Built AI-powered product image analysis system for automatic product creation.',
+                'Built the RTL Arabic WordPress/WooCommerce storefront and the custom kitronic-tools plugin (15+ modules) independently.',
+                'Implemented an extensible class-based architecture for dynamic frontend, settings dashboard, communication channels, notifications, and AI skills.',
+                'Integrated external AI APIs for HTTP prompt-based chatbot orchestration ("Dreamy") and Telegram Admin Bot image analysis to auto-generate product drafts.',
             ],
         ],
     ],
